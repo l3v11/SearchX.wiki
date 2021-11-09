@@ -1,24 +1,9 @@
-**Installing requirements**
-- For Debian based distros
+- Install Docker Compose
 ```
-sudo apt install python3
-sudo snap install docker 
-```
-- For Arch and it's derivatives
-```
-sudo pacman -S docker python
+sudo apt install docker-compose
 ```
 
-**Running the bot**
-- Start docker daemon (skip if already running)
+- Start the bot
 ```
-sudo dockerd
-```
-- Build Docker image
-```
-sudo docker build . -t search-bot
-```
-- Run the image
-```
-sudo docker run search-bot
+docker-compose up
 ```
