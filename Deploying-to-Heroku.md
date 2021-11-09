@@ -11,7 +11,7 @@
 1. `HEROKU_API_KEY`: Get the API Key from Heroku [Account Settings](https://dashboard.heroku.com/account)
 2. `HEROKU_EMAIL`: Email address of your Heroku Account
 3. `HEROKU_APP_NAME`: Name of your Heroku App. It must be unique on Heroku.
-4. `CONFIG_ENV_URL`: Upload the **config.env** file on [GitHub Gist](https://gist.github.com). Now open the raw link of that gist and remove [commit id](https://github.com/l3v11/SearchX/wiki/Frequently-Asked-Questions#how-to-remove-commit-id-from-gist-raw-link) from the link. Then fill the var with that link.
+4. `CONFIG_ENV_URL`: Upload the **config.env** file on [GitHub Gist](https://gist.github.com). Now open the raw link of that gist and remove [commit id](https://github.com/l3v11/SearchX/wiki/Frequently-Asked-Questions#how-to-remove-commit-id-from-a-gist-raw-link) from the link. Then fill the var with that link.
 - Then go to the Actions tab on your repo
 - Select **Deploy to Heroku** from All workflow list
 - Click on **Run workflow**
