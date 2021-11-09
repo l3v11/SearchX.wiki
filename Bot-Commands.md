@@ -11,5 +11,5 @@ log - Get the log file
 - Open [@BotFather](https://t.me/BotFather)
 - Send `/mybots` command
 - Choose your bot from the list
-- Click on Edit Bot -> Edit Commands
+- Click on *Edit Bot* -> *Edit Commands*
 - Then send the [commands list](https://github.com/l3v11/SearchX/wiki/Bot-Commands#commands-list)
