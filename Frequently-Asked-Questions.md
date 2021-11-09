@@ -5,7 +5,7 @@ This is a telegram bot writen in python for searching data on Google Drive. Supp
 No, they will flag your account.
 
 ### Why there's no "Deploy to Heroku" button?
-Deploy using [Workflow](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-workflow) or [CLI](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-cli). But if you need that button, follow the below steps
+Deploy with [Workflow](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-workflow) or [CLI](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-cli). But if you need that button, follow the below steps
 - Fork the [repo](https://github.com/l3v11/SearchX)
 - Upload this [app.json](https://gist.github.com/l3v11/abb7c0461629883aed5a8bda8142e805) file on the root directory of your forked repo
 - Then add the below code in Readme.md
