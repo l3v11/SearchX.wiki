@@ -1,0 +1,35 @@
+### Getting the credentials.json file
+- Visit the [Google Cloud Platform](https://console.developers.google.com/apis/credentials)
+- Go to the OAuth consent screen tab, fill the form and save it
+- Then go to the Credentials tab and click on Create Credentials -> OAuth client ID
+- Choose Desktop from the list and click on Create button
+- Now click on Download JSON button to download the credential file
+- Move that file to the root of the repo and rename it to **credentials.json**
+- Then run the below script
+```
+pip3 install google-api-python-client google-auth-httplib2 google-auth-oauthlib
+```
+
+### Getting the drive_list file
+- Run the below script and follow the screen to get the **drive_list** file
+```
+python3 dlist.py
+```
+
+### Setting up the config.env file
+> Rename config_sample.env to config.env
+
+***Required config***
+- `BOT_TOKEN`: Get this token by creating a bot in [@BotFather](https://t.me/BotFather)
+- `OWNER_ID`: Fill the user ID of bot owner
+- `DRIVE_TOKEN`: Run the below script to generate this token
+```
+python3 dtoken.py
+```
+
+***Optional config***
+- `AUTHORIZED_CHATS`: Fill the user_id and/or chat_id you want to authorize, separate them with space. *Example:*
+```
+1234567890 -1122334455 6915401739
+```
+- `DRIVE_LIST_URL`: Upload the **drive_list** file on [GitHub Gist](https://gist.github.com). Now open the raw link of that gist and remove [commit id](https://github.com/l3v11/SearchX/wiki/Frequently-Asked-Questions#how-to-remove-commit-id-from-gist-raw-link) from the link. Then fill the var with that link.
