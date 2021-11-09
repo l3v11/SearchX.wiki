@@ -32,4 +32,4 @@ python3 dtoken.py
 ```
 1234567890 -1122334455 6915401739
 ```
-- `DRIVE_LIST_URL`: Upload the **drive_list** file on [GitHub Gist](https://gist.github.com). Now open the raw link of that gist and remove [commit id](https://github.com/l3v11/SearchX/wiki/Frequently-Asked-Questions#how-to-remove-commit-id-from-gist-raw-link) from the link. Then fill the var with that link.
+- `DRIVE_LIST_URL`: Upload the **drive_list** file on [GitHub Gist](https://gist.github.com). Now open the raw link of that gist and remove [commit id](https://github.com/l3v11/SearchX/wiki/Frequently-Asked-Questions#how-to-remove-commit-id-from-a-gist-raw-link) from the link. Then fill the var with that link.
