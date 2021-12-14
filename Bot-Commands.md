@@ -3,11 +3,12 @@
 start - Start the bot
 search - Search data on drives
 clone - Copy data to Drive
-count - Count data on Drive
+count - Count data of Drive
 del - Delete data from Drive
 users - View authorized chats
 shell - Execute bash commands
 log - Get the log file
+help - Get help
 ```
 
 ### Setting up the commands
