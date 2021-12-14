@@ -30,6 +30,27 @@ Now focus on the link, there's an alphanumeric code exists after **raw** and bef
 https://gist.githubusercontent.com/l3v11/7o1eed3691f87f7dcah11af1ld4bdeb1/raw/config.env
 ```
 
+### How to add SAs into Shared Drive
+- Mount the accounts folder
+```
+cd accounts
+```
+> Grab emails form all SAs into emails.txt file
+
+- For Windows using PowerShell
+```
+$emails = Get-ChildItem .\**.json |Get-Content -Raw |ConvertFrom-Json |Select -ExpandProperty client_email >>emails.txt
+```
+- For Linux / MacOs
+```
+grep -oPh '"client_email": "\K[^"]+' *.json > emails.txt
+```
+- Unmount the acounts folder
+```
+cd ..
+```
+- Now add emails from emails.txt to a Google Group, then add that Google Group to your Shared Drive and promote to `Manager`. After that delete email.txt file from the accounts folder.
+
 ### Getting this error - 'python3' is not recognized as an internal or external command, operable program or batch file.
 Use `py` instead of `python3`
 
