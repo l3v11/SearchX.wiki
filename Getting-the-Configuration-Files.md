@@ -22,6 +22,8 @@ python3 dlist.py
 ```
 python3 gen_sa.py --download-keys PROJECTID
 ```
+<br>
+
 > There are two methods available for creating Service Accounts
 - [Creating SAs in existing project (Recommended)](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#creating-sas-in-existing-project-recommended)
 - [Creating SAs in new project](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#creating-sas-in-new-project)
