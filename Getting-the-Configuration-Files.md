@@ -23,11 +23,15 @@ python3 dlist.py
 - `BOT_TOKEN`: Get this token by creating a bot in [@BotFather](https://t.me/BotFather)
 - `OWNER_ID`: Fill the user ID of bot owner
 - `DRIVE_TOKEN`: Run the below script to generate this token
+- `DRIVE_FOLDER_ID`: Fill the folder ID of drive where the data will be cloned to
 ```
 python3 dtoken.py
 ```
 
 ***Optional config***
 - `AUTHORIZED_CHATS`: Fill the user_id and/or chat_id you want to authorize, separate them with space.<br>**Example:** *1234567890* *-1122334455* *921229569*
-
+- `IS_TEAM_DRIVE`: Set to **True** if the *DRIVE_FOLDER_ID* is from a Shared Drive
+- `USE_SERVICE_ACCOUNTS`: Set to **True** if the data will be cloned using Service Accounts
+- `DRIVE_INDEX_URL`: Refer to maple's [GDIndex](https://github.com/maple3142/GDIndex/) or Bhadoo's [Google Drive Index](https://gitlab.com/ParveenBhadooOfficial/Google-Drive-Index)<br>**Note:** The Index URL should not have any trailing '**/**'
+- `ACCOUNTS_ZIP_URL`: 
 - `DRIVE_LIST_URL`: Upload the **drive_list** file on [GitHub Gist](https://gist.github.com). Now open the raw link of that gist and remove [commit id](https://github.com/l3v11/SearchX/wiki/Frequently-Asked-Questions#how-to-remove-commit-id-from-a-gist-raw-link) from the link. Then fill the var with that link.<br>**Note:** This var is required for Deploying with [Workflow](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-workflow) to Heroku.
