@@ -16,6 +16,40 @@ pip3 install google-api-python-client google-auth-httplib2 google-auth-oauthlib
 python3 dlist.py
 ```
 
+### Getting the Service Account files
+**Warning:** Abuse of this feature is not the aim and not recommended to make a lot of projects, just one project and 100 SAs will allow a plenty of use. It's also possible that over abuse might get the projects banned by Google.
+> **NOTE:** If you have created SAs in the past from this script, you can also just re-download the keys by running the below script
+```
+python3 gen_sa.py --download-keys PROJECTID
+```
+> There are two methods available for creating Service Accounts
+- [Creating SAs in existing project (Recommended)](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#creating-sas-in-existing-project-recommended)
+- [Creating SAs in new project](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#creating-sas-in-new-project)
+##### Creating SAs in existing project (Recommended)
+- List projects ids
+```
+python3 gen_sa.py --list-projects
+```
+- Enable services
+```
+python3 gen_sa.py --enable-services PROJECTID
+```
+- Create Sevice Accounts
+```
+python3 gen_sa.py --create-sas PROJECTID
+```
+- Download Sevice Accounts
+```
+python3 gen_sa.py --download-keys PROJECTID
+```
+> **Note:** Remember to replace `PROJECTID` with your project id.
+
+##### Creating SAs in new project
+- Run the below script to generate Service Accounts and download automatically
+```
+python3 gen_sa_accounts.py --quick-setup 1 --new-only
+```
+
 ### Setting up the config.env file
 > Rename config_sample.env to config.env
 
