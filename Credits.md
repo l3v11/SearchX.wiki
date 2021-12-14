@@ -3,3 +3,4 @@
 - [Kaizoku](https://github.com/animekaizoku) - Applied various patches to improve performance and stability
 - [Snape](https://github.com/snape541) - Fixed some bugs
 - [Levi](https://github.com/l3v11) - A noob who touched some codes and re-wrote the whole wiki from scratch
+- [Anas](https://github.com/anasty17) - Added count, delete and shell modules
