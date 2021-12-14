@@ -9,5 +9,9 @@
 - Re-wrote the whole wiki from scratch and made it beginner friendly
 - Reduced time to build the bot
 - Added Shell module to execute bash commands on the bot
+- Added clone module to clone data from drive
+- Added count to get the size of a directory or file
+- Added delete module to delete data on the drive from bot
+- Added help module to get help about the bot
 
 *(To be continued)*
