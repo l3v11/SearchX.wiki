@@ -33,5 +33,5 @@ python3 dtoken.py
 - `IS_TEAM_DRIVE`: Set to **True** if the *DRIVE_FOLDER_ID* is from a Shared Drive
 - `USE_SERVICE_ACCOUNTS`: Set to **True** if the data will be cloned using Service Accounts
 - `DRIVE_INDEX_URL`: Refer to maple's [GDIndex](https://github.com/maple3142/GDIndex/) or Bhadoo's [Google Drive Index](https://gitlab.com/ParveenBhadooOfficial/Google-Drive-Index)<br>**Note:** The Index URL should not have any trailing '**/**'
-- `ACCOUNTS_ZIP_URL`: 
+- `ACCOUNTS_ZIP_URL`: Archive the **accounts** folder to a zip file. Then fill the direct download link of that file.
 - `DRIVE_LIST_URL`: Upload the **drive_list** file on [GitHub Gist](https://gist.github.com). Now open the raw link of that gist and remove [commit id](https://github.com/l3v11/SearchX/wiki/Frequently-Asked-Questions#how-to-remove-commit-id-from-a-gist-raw-link) from the link. Then fill the var with that link.<br>**Note:** This var is required for Deploying with [Workflow](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-workflow) to Heroku.
