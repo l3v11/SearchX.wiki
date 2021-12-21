@@ -55,4 +55,4 @@ cd ..
 Use `py` instead of `python3`
 
 ### How to fix when the bot gets stuck while searching?
-Check the log file first. If it doesn't help then go [here](https://github.com/l3v11/SearchX/tree/master/bot/helper/drive_utils/gdriveTools.py#L19) and change the `telegraph_limit` value to a lower value. Default is 95.
+Check the log file first. If it doesn't help then go [here](https://github.com/l3v11/SearchX/tree/master/bot/helper/drive_utils/gdriveTools.py#L30) and change the `telegraph_limit` value to a lower value. Default is 95.
