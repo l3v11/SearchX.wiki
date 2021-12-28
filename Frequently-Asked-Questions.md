@@ -54,31 +54,6 @@ cd ..
 ```
 - Now add emails from emails.txt to a Google Group, then add that Google Group to your Shared Drive and promote to `Manager`. After that delete email.txt file from the accounts folder.
 
-### How to get GDToT cookies
-- Login / Register to [GDToT](https://new.gdtot.eu)
-- Copy the below script and paste it on the address bar
-```
-javascript:(function () {
-  const input = document.createElement('input');
-  input.value = JSON.stringify({url : window.location.href, cookie : document.cookie});
-  document.body.appendChild(input);
-  input.focus();
-  input.select();
-  var result = document.execCommand('copy');
-  document.body.removeChild(input);
-  if(result)
-    alert('Copied cookies to clipboard');
-  else
-    prompt('Copy the below cookies\n', input.value);
-})();
-```
-- Hit enter and the browser will prompt an alert
-- Now check the clipboard, there will be a data like this, that's the GDToT cookies
-```
-{"url":"https://new.gdtot.eu/","cookie":"crypt=NGxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxWdSVT0%3D; PHPSESSID=k2xxxxxxxxxxxxxxxxxxxxj63o"}
-```
-- Then focus on the cookies, there will be the value of `PHPSESSID` and `CRYPT`
-
 ### Getting this error - 'python3' is not recognized as an internal or external command, operable program or batch file.
 Use `py` instead of `python3`
 
