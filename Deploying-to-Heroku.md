@@ -38,7 +38,7 @@ heroku stack:set container -a APPNAME
 ```
 - Add the config files
 ```
-git add -f config.env drive_list
+git add -f .
 ```
 - Commit new changes
 ```
