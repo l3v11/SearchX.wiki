@@ -1,5 +1,5 @@
 ### What's this bot about?
-This is a telegram bot writen in python for searching data on Google Drive. Supports multiple Shared Drives (TDs).
+This is a telegram bot writen in python for searching data on Google Drive. Supports multiple Shared Drives (TDs). Able to clone data from drive.
 
 ### Can I deploy this bot on [Railway](https://railway.app)?
 No, they will flag your account.
@@ -19,6 +19,9 @@ Yes, that means it can search on sub-directories too.
 
 ### Will this bot work with Folder ID?
 No
+
+### Does this bot support cloning files?
+Yes, that means it can clone data from drive or gdtot links.
 
 ### How to remove commit id from a gist raw link?
 For example here's a gist raw link from which we will remove the commit id
@@ -50,6 +53,31 @@ grep -oPh '"client_email": "\K[^"]+' *.json > emails.txt
 cd ..
 ```
 - Now add emails from emails.txt to a Google Group, then add that Google Group to your Shared Drive and promote to `Manager`. After that delete email.txt file from the accounts folder.
+
+### How to get GDToT cookies
+- Login / Register to [GDToT](https://new.gdtot.eu)
+- Copy the below script and paste it on the address bar
+```
+javascript:(function () {
+  const input = document.createElement('input');
+  input.value = JSON.stringify({url : window.location.href, cookie : document.cookie});
+  document.body.appendChild(input);
+  input.focus();
+  input.select();
+  var result = document.execCommand('copy');
+  document.body.removeChild(input);
+  if(result)
+    alert('Copied cookies to clipboard');
+  else
+    prompt('Copy the below cookies\n', input.value);
+})();
+```
+- Hit enter and the browser will prompt an alert
+- Now check the clipboard, there will be a data like this, that's the GDToT cookies
+```
+{"url":"https://new.gdtot.eu/","cookie":"crypt=NGxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxWdSVT0%3D; PHPSESSID=k2xxxxxxxxxxxxxxxxxxxxj63o"}
+```
+- Then focus on the cookies, there will be the value of `PHPSESSID` and `CRYPT`
 
 ### Getting this error - 'python3' is not recognized as an internal or external command, operable program or batch file.
 Use `py` instead of `python3`
