@@ -13,5 +13,6 @@
 - Added count to get the size of a directory or file
 - Added delete module to delete data on the drive from bot
 - Added help module to get help about the bot
+- Added GDToT support for cloning files from GDToT link
 
 *(To be continued)*
