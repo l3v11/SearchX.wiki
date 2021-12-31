@@ -5,6 +5,8 @@ search - Search data on drives
 clone - Copy data to Drive
 count - Count data of Drive
 del - Delete data from Drive
+authorize - Grant authorization of an user
+unauthorize - Revoke authorization of an user
 users - View authorized chats
 shell - Execute bash commands
 log - Get the log file
