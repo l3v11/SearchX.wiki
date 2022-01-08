@@ -15,5 +15,5 @@
 - Added help module to get help about the bot
 - Added GDToT support for cloning files from GDToT link
 - Added MongoDB support for storing authorized users
-- Added permission module for setting file/folder permission to anyone with the link from the bot
+- Added permission module for setting data permission to 'Anyone with the link' from the bot
 - Added option to use token.json (DRIVE_TOKEN) file for authorization when the bot gives error while using SA
