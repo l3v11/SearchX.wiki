@@ -1,8 +1,8 @@
 **Here's the list of features supported by the bot**
 
 - Searching on multiple TeamDrives with Recursive Search 
-- Cloning data from Google Drive or GDToT links
-- Counting data from Google Drive or GDToT links
+- Cloning data from Google Drive/AppDrive/DriveApp/GDToT links
+- Counting data from Google Drive links
 - Deleting data from Google Drive
 - Setting data permission to 'Anyone with the link' directly from the bot
 - MongoDB for storing authorized users
