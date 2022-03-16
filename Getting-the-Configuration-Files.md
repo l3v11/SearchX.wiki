@@ -54,28 +54,10 @@ python3 gen_sa_accounts.py --quick-setup 1 --new-only
 
 ### Getting the GDToT cookies
 - Login / Register to [GDToT](https://new.gdtot.eu)
-- Copy the below script and paste it on the address bar
+- Copy paste the below script on the address bar
 ```
-javascript:(function () {
-  const input = document.createElement('input');
-  input.value = JSON.stringify({url : window.location.href, cookie : document.cookie});
-  document.body.appendChild(input);
-  input.focus();
-  input.select();
-  var result = document.execCommand('copy');
-  document.body.removeChild(input);
-  if(result)
-    alert('Copied cookies to clipboard');
-  else
-    prompt('Copy the below cookies\n', input.value);
-})();
+javascript:(document.cookie);
 ```
-- Hit enter and the browser will prompt an alert
-- Now check the clipboard, there will be a data like this, that's the GDToT cookies
-```
-{"url":"https://new.gdtot.eu/","cookie":"crypt=NGxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxWdSVT0%3D; PHPSESSID=k2xxxxxxxxxxxxxxxxxxxxj63o"}
-```
-- Then focus on the cookies, there will be the value of `PHPSESSID` and `CRYPT`
 
 ### Setting up the config.env file
 > Rename config_sample.env to config.env
@@ -88,14 +70,16 @@ javascript:(function () {
 python3 dtoken.py
 ```
 - `DRIVE_FOLDER_ID`: Fill the folder ID of drive where the data will be cloned to
+- `TELEGRAPH_ACCS`: Choose how many telegraph tokens will be generated *(Default is 2)*
 
 ***Optional config***
 - `AUTHORIZED_CHATS`: Fill the user_id and/or chat_id you want to authorize, separate them with space.<br>**Example:** *1234567890* *-1122334455* *921229569*
 - `DATABASE_URL`: Create a cluster on [MongoDB](https://www.mongodb.com) to get this value
 - `IS_TEAM_DRIVE`: Set to **True** if the *DRIVE_FOLDER_ID* is from a Shared Drive
 - `USE_SERVICE_ACCOUNTS`: Set to **True** if the data will be cloned using Service Accounts. Refer to [Getting the Service Account files](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files#getting-the-service-account-files) for this to work.
-- `PHPSESSID`: Refer to [Getting the GDToT cookies](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#getting-the-gdtot-cookies) to get this value
-- `CRYPT`: Refer to [Getting the GDToT cookies](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#getting-the-gdtot-cookies) to get this value
+- `GDTOT_CRYPT`: Refer to [Getting the GDToT cookies](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#getting-the-gdtot-cookies) and fill the var with *CRYPT* value
+- `APPDRIVE_EMAIL`: Fill the email address of [AppDrive](https://appdrive.in) account
+- `APPDRIVE_PASS`: Fill the password of [AppDrive](https://appdrive.in) account
 - `DRIVE_INDEX_URL`: Refer to maple's [GDIndex](https://github.com/maple3142/GDIndex/) or Bhadoo's [Google Drive Index](https://gitlab.com/ParveenBhadooOfficial/Google-Drive-Index)<br>**Note:** The Index URL should not have any trailing '**/**'
 - `ACCOUNTS_ZIP_URL`: Archive the **accounts** folder to a zip file. Then fill the direct download link of that file.
 - `DRIVE_LIST_URL`: Upload the **drive_list** file on [GitHub Gist](https://gist.github.com). Now open the raw link of that gist and remove [commit id](https://github.com/l3v11/SearchX/wiki/Frequently-Asked-Questions#how-to-remove-commit-id-from-a-gist-raw-link) from the link. Then fill the var with that link.<br>**Note:** This var is required for Deploying with [Workflow](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-workflow) to Heroku.
