@@ -1,7 +1,7 @@
 ### Commands list
 ```
 start - Start the bot
-search - Search data on drives
+find - Search data on drives
 clone - Copy data to Drive
 count - Count data of Drive
 perm - Set data permission to Anyone
@@ -10,6 +10,7 @@ authorize - Grant authorization of an user
 unauthorize - Revoke authorization of an user
 users - View authorized chats
 shell - Execute bash commands
+ping - Ping the bot
 log - Get the log file
 help - Get help
 ```
