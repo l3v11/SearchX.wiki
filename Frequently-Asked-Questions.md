@@ -21,7 +21,7 @@ Yes, that means it can search on sub-directories too.
 No
 
 ### Does this bot support cloning files?
-Yes, that means it can clone data from drive or gdtot links.
+Yes, that means it can clone data from Drive / AppDrive / GDToT links.
 
 ### How to remove commit id from a gist raw link?
 For example here's a gist raw link from which we will remove the commit id
@@ -48,7 +48,7 @@ $emails = Get-ChildItem .\**.json |Get-Content -Raw |ConvertFrom-Json |Select -E
 ```
 grep -oPh '"client_email": "\K[^"]+' *.json > emails.txt
 ```
-- Unmount the acounts folder
+- Unmount the accounts folder
 ```
 cd ..
 ```
@@ -56,6 +56,3 @@ cd ..
 
 ### Getting this error - 'python3' is not recognized as an internal or external command, operable program or batch file.
 Use `py` instead of `python3`
-
-### How to fix when the bot gets stuck while searching?
-Check the log file first. If it doesn't help then go [here](https://github.com/l3v11/SearchX/tree/master/bot/helper/drive_utils/gdriveTools.py#L30) and change the `telegraph_limit` value to a lower value. Default is 95.
