@@ -18,3 +18,13 @@
 - Added MongoDB support for storing authorized users
 - Added permission module for setting data permission to 'Anyone with the link' from the bot
 - Added option to use token.json (DRIVE_TOKEN) file for authorization when the bot gives error while using SA
+- Added support for deploying the bot to Repl
+- Implemented Batch HTTP Request in the drive_query function
+- Removed index link support from drive_list function
+- Added multi-page telegraph support
+- Removed regex from drive_query function for better results
+- Added ping module
+- Set retry attempt to 3
+- Improved GDToT function
+- Removed unnecessary functions
+- Added multi-token telegraph support
