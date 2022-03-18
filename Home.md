@@ -14,7 +14,7 @@ cd SearchX
 ### Deploying the bot
 > There are three guides available for deploying the bot
 - [Deploying to Heroku](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku) (free)
-- [Deploying to Repl](https://github.com/l3v11/SearchX/wiki/Deploying-to-Repl) (free)
+- [Deploying to Replit](https://github.com/l3v11/SearchX/wiki/Deploying-to-Replit) (free)
 - [Deploying to VPS](https://github.com/l3v11/SearchX/wiki/Deploying-to-VPS) (paid)
 
 ### Searching data efficiently
