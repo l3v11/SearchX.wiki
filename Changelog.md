@@ -28,3 +28,5 @@
 - Improved GDToT function
 - Removed unnecessary functions
 - Added multi-token telegraph support
+- Added support for token.json file
+- Disabled OAuth OOB flow due to Google deprecation
