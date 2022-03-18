@@ -1,0 +1,3 @@
+- Import the [repo](https://github.com/l3v11/SearchX) on [Replit](https://replit.com)
+- Add the [config files](https://github.com/l3v11/SearchX/wiki#configuring-the-bot) there
+- After adding the files, click on the `Start` button and it will install the requirements and start the bot

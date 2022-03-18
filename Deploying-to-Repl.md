@@ -1,3 +1,0 @@
-- Import the [repo](https://github.com/l3v11/SearchX) on [Repl](https://replit.com)
-- Add config files namely - drive_list (or DRIVE_LIST_URL in Config), and lastly config.env
-- After adding the files, click on the Start button and it will install the requirements first and start the bot !!!
