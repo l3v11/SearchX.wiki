@@ -65,14 +65,14 @@ javascript:(document.cookie);
 ***Required config***
 - `BOT_TOKEN`: Get this token by creating a bot in [@BotFather](https://t.me/BotFather)
 - `OWNER_ID`: Fill the user ID of bot owner
-- `DRIVE_TOKEN`: Run the below script to generate this token
-```
-python3 dtoken.py
-```
 - `DRIVE_FOLDER_ID`: Fill the folder ID of drive where the data will be cloned to
 - `TELEGRAPH_ACCS`: Choose how many telegraph tokens will be generated *(Default is 2)*
 
 ***Optional config***
+- `DRIVE_TOKEN`: Run the below script to generate this token
+```
+python3 dtoken.py
+```
 - `AUTHORIZED_CHATS`: Fill the user_id and/or chat_id you want to authorize, separate them with space.<br>**Example:** *1234567890* *-1122334455* *921229569*
 - `DATABASE_URL`: Create a cluster on [MongoDB](https://www.mongodb.com) to get this value
 - `IS_TEAM_DRIVE`: Set to **True** if the *DRIVE_FOLDER_ID* is from a Shared Drive
