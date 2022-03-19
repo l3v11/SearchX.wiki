@@ -8,8 +8,9 @@
 - Deleting data from Google Drive
 - Setting data permission to 'Anyone with the link' directly from the bot
 - MongoDB for storing authorized users
-- Deploying with Docker
+- Deploying to VPS
 - Deploying to Heroku with GitHub Workflow
+- Deploying to Replit
 - Multi-token telegraph support
 - Multi-page telegraph page results
 - Service Account (SA) for bypassing Google's limits
