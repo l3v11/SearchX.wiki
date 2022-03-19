@@ -6,15 +6,15 @@
 - Now click on the *Download JSON* button to download the credential file
 - Move that file to the root of the repo and rename it to **credentials.json**
 - Then run the below script
-```
-pip3 install google-api-python-client google-auth-httplib2 google-auth-oauthlib
-```
+  ```
+  pip3 install google-api-python-client google-auth-httplib2 google-auth-oauthlib
+  ```
 
 ### Getting the drive_list file
 - Run the below script and follow the screen to get the **drive_list** file
-```
-python3 dlist.py
-```
+  ```
+  python3 dlist.py
+  ```
 
 ### Getting the Service Account files
 **Warning:** Abuse of this feature is not the aim and not recommended to make a lot of projects, just one project and 100 SAs will allow a plenty of use. It's also possible that over abuse might get the projects banned by Google.
@@ -29,35 +29,35 @@ python3 gen_sa.py --download-keys PROJECTID
 - [Creating SAs in new project](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#creating-sas-in-new-project)
 ##### Creating SAs in existing project (Recommended)
 - List projects ids
-```
-python3 gen_sa.py --list-projects
-```
+  ```
+  python3 gen_sa.py --list-projects
+  ```
 - Enable services
-```
-python3 gen_sa.py --enable-services PROJECTID
-```
+  ```
+  python3 gen_sa.py --enable-services PROJECTID
+  ```
 - Create Sevice Accounts
-```
-python3 gen_sa.py --create-sas PROJECTID
-```
+  ```
+  python3 gen_sa.py --create-sas PROJECTID
+  ```
 - Download Sevice Accounts
-```
-python3 gen_sa.py --download-keys PROJECTID
-```
+  ```
+  python3 gen_sa.py --download-keys PROJECTID
+  ```
 > **Note:** Remember to replace `PROJECTID` with your project id.
 
 ##### Creating SAs in new project
 - Run the below script to generate Service Accounts and download automatically
-```
-python3 gen_sa_accounts.py --quick-setup 1 --new-only
-```
+  ```
+  python3 gen_sa_accounts.py --quick-setup 1 --new-only
+  ```
 
 ### Getting the GDToT cookies
 - Login / Register to [GDToT](https://new.gdtot.eu)
 - Copy paste the below script on the address bar
-```
-javascript:(document.cookie);
-```
+  ```
+  javascript:(document.cookie);
+  ```
 
 ### Setting up the config.env file
 > Rename config_sample.env to config.env
@@ -70,9 +70,9 @@ javascript:(document.cookie);
 
 ***Optional config***
 - `DRIVE_TOKEN`: Run the below script to generate this token
-```
-python3 dtoken.py
-```
+  ```
+  python3 dtoken.py
+  ```
 - `AUTHORIZED_CHATS`: Fill the user_id and/or chat_id you want to authorize, separate them with space.<br>**Example:** *1234567890* *-1122334455* *921229569*
 - `DATABASE_URL`: Create a cluster on [MongoDB](https://www.mongodb.com) to get this value
 - `IS_TEAM_DRIVE`: Set to **True** if the *DRIVE_FOLDER_ID* is from a Shared Drive
