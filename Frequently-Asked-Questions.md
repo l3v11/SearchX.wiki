@@ -9,10 +9,10 @@ Deploy with [Workflow](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku
 - Fork the [repo](https://github.com/l3v11/SearchX)
 - Upload this [app.json](https://gist.github.com/l3v11/abb7c0461629883aed5a8bda8142e805) file on the root directory of your forked repo
 - Then add the below code in Readme.md
-```
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/<username>/SearchX)
-```
-> **Note**: Remember to replace `<username>` with your GitHub username
+  ```
+  [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/<username>/SearchX)
+  ```
+  > **Note**: Remember to replace `<username>` with your GitHub username
 
 ### Does this bot support recursive search?
 Yes, that means it can search on sub-directories too.
@@ -35,23 +35,23 @@ https://gist.githubusercontent.com/l3v11/7o1eed3691f87f7dcah11af1ld4bdeb1/raw/co
 
 ### How to add SAs into Shared Drive
 - Mount the accounts folder
-```
-cd accounts
-```
-> Grab emails form all SAs into emails.txt file
+  ```
+  cd accounts
+  ```
+  > Grab emails form all SAs into emails.txt file
 
 - For Windows using PowerShell
-```
-$emails = Get-ChildItem .\**.json |Get-Content -Raw |ConvertFrom-Json |Select -ExpandProperty client_email >>emails.txt
-```
+  ```
+  $emails = Get-ChildItem .\**.json |Get-Content -Raw |ConvertFrom-Json |Select -ExpandProperty client_email >>emails.txt
+  ```
 - For Linux / MacOs
-```
-grep -oPh '"client_email": "\K[^"]+' *.json > emails.txt
-```
+  ```
+  grep -oPh '"client_email": "\K[^"]+' *.json > emails.txt
+  ```
 - Unmount the accounts folder
-```
-cd ..
-```
+  ```
+  cd ..
+  ```
 - Now add emails from emails.txt to a Google Group, then add that Google Group to your Shared Drive and promote to `Manager`. After that delete email.txt file from the accounts folder.
 
 ### Getting this error - 'python3' is not recognized as an internal or external command, operable program or batch file.
