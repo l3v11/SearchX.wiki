@@ -16,43 +16,43 @@
 - Select *Deploy to Heroku* from the *All workflow* list
 - Click on *Run workflow* -> *Run workflow*
 - After that turn on the app dyno 
-> **Note**: Don't change variables from Heroku. If you want to change any var, do it in config.env file on your gist, after that restart the app dyno.
+  > **Note**: Don't change variables from Heroku. If you want to change any var, do it in config.env file on your gist, after that restart the app dyno.
 
 ### Deploying with CLI
 - Install [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli)
 - Login to your heroku account
-```
-heroku login -i
-```
+  ```
+  heroku login -i
+  ```
 - Create a new app
-```
-heroku apps:create APPNAME
-```
+  ```
+  heroku apps:create APPNAME
+  ```
 - Connect the app to the repo
-```
-heroku git:remote -a APPNAME
-```
+  ```
+  heroku git:remote -a APPNAME
+  ```
 - Change stack of the app to container
-```
-heroku stack:set container -a APPNAME
-```
+  ```
+  heroku stack:set container -a APPNAME
+  ```
 - Add the config files
-```
-git add -f .
-```
+  ```
+  git add -f .
+  ```
 - Commit new changes
-```
-git commit -m "Added config"
-```
+  ```
+  git commit -m "Added config"
+  ```
 - Push the repo to heroku
-```
-git push heroku main --force
-```
+  ```
+  git push heroku main --force
+  ```
 - Now restart the app dyno
-```
-heroku ps:scale worker=0 -a APPNAME
-```
-```
-heroku ps:scale worker=1 -a APPNAME
-```
-> **Note**: Remember to replace `APPNAME` with your app's name.
+  ```
+  heroku ps:scale worker=0 -a APPNAME
+  ```
+  ```
+  heroku ps:scale worker=1 -a APPNAME
+  ```
+  > **Note**: Remember to replace `APPNAME` with your app's name.
