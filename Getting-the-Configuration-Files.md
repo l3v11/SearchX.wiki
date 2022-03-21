@@ -16,6 +16,12 @@
   python3 dlist.py
   ```
 
+### Getting the token.json file
+- Run the below script to generate the **token.json** file
+  ```
+  python3 dtoken.py
+  ```
+
 ### Getting the Service Account files
 **Warning:** Abuse of this feature is not the aim and not recommended to make a lot of projects, just one project and 100 SAs will allow a plenty of use. It's also possible that over abuse might get the projects banned by Google.
 > **NOTE:** If you have created SAs in the past from this script, you can also just re-download the keys by running the below script
@@ -69,10 +75,6 @@ python3 gen_sa.py --download-keys PROJECTID
 - `TELEGRAPH_ACCS`: Choose how many telegraph tokens will be generated *(Default is 2)*
 
 ***Optional config***
-- `DRIVE_TOKEN`: Run the below script to generate this token
-  ```
-  python3 dtoken.py
-  ```
 - `AUTHORIZED_CHATS`: Fill the user_id and/or chat_id you want to authorize, separate them with space.<br>**Example:** *1234567890* *-1122334455* *921229569*
 - `DATABASE_URL`: Create a cluster on [MongoDB](https://www.mongodb.com) to get this value
 - `IS_TEAM_DRIVE`: Set to **True** if the *DRIVE_FOLDER_ID* is from a Shared Drive
