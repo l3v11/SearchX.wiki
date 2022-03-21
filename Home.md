@@ -6,7 +6,7 @@
   cd SearchX
   ```
 ### Configuring the bot
-> There are three mandatory files that are needed for the bot to run
+> There are four mandatory files that are needed for the bot to run
 1. [credentials.json](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files#getting-the-credentialsjson-file)
 2. [drive_list](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files#getting-the-drive_list-file)
 3. [token.json](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files#getting-the-tokenjson-file)
