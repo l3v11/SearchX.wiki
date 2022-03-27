@@ -30,3 +30,4 @@
 - Added multi-token telegraph support
 - Added support for token.json file
 - Disabled OAuth OOB flow due to Google deprecation
+- Added an option to generate the list of all shared drives connected to a google account into the drive_list file
