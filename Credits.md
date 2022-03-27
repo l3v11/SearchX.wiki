@@ -7,3 +7,4 @@
 - [Yuuki](https://github.com/xcscxr) - Added AppDrive and GDToT support
 - [Dr. Metformin](https://github.com/anymeofu) - Added support for deploying to Replit
 - [Hrutvik](https://github.com/hsj51) - Added multi-token telegraph support
+- [SpeedX](https://github.com/SpeedyIndeedy) - Added all shared drives list support
