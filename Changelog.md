@@ -30,4 +30,8 @@
 - Added multi-token telegraph support
 - Added support for token.json file
 - Disabled OAuth OOB flow due to Google deprecation
+- Removed DRIVE_TOKEN env variable support
 - Added an option to generate the list of all shared drives connected to a google account into the drive_list file
+- Added clone status support
+- Fixed an issue where the bot was logging "Message to edit not found" error in every task of clone status function
+- Removed replit support as it exposes credentials in public repl
