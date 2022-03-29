@@ -13,9 +13,8 @@
 4. [config.env](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files#setting-up-the-configenv-file)
 
 ### Deploying the bot
-> There are three guides available for deploying the bot
+> There are two guides available for deploying the bot
 - [Deploying to Heroku](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku) (free)
-- [Deploying to Replit](https://github.com/l3v11/SearchX/wiki/Deploying-to-Replit) (free)
 - [Deploying to VPS](https://github.com/l3v11/SearchX/wiki/Deploying-to-VPS) (paid)
 
 ### Searching data efficiently
