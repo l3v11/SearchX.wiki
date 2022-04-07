@@ -1,6 +1,7 @@
 **Here's the list of changes made to the bot**
 
-- Cloned the SearchX-bot repo created by Sreeraj V R, applied patches from Kaizoku
+- Made a clone of the SearchX-bot repo created by Sreeraj V R
+- Applied patches from Kaizoku
 - Added option to load config.env and drive_list file externally from a direct link
 - Removed TELEGRAPH_TOKEN env variable, now it will be generated automatically when the bot starts
 - Removed authentication with Google Drive using token.pickle file, added DRIVE_TOKEN env variable, it will be used to authenticate with Google Drive
@@ -8,19 +9,20 @@
 - Added support for deploying the bot to Heroku with GitHub Workflow
 - Re-wrote the whole wiki from scratch and made it beginner friendly
 - Reduced time to build the bot
-- Added Shell module to execute bash commands on the bot
+- Added Shell module to execute bash commands from the bot
 - Added clone module to clone data from drive
-- Added count to get the size of a directory or file
+- Added count module to get the size of a directory or file
 - Added delete module to delete data on the drive from bot
-- Added help module to get help about the bot
+- Added help module for getting help about the bot
 - Added GDToT support for cloning files from GDToT link
 - Brought back authorized_chats.txt support and Authorization module
 - Added MongoDB support for storing authorized users
 - Added permission module for setting data permission to 'Anyone with the link' from the bot
 - Added option to use token.json (DRIVE_TOKEN) file for authorization when the bot gives error while using SA
-- Added support for deploying the bot to Repl
+- Added Appdrive + DriveApp support and updated GDToT
+- Added support for deploying the bot to Replit
 - Implemented Batch HTTP Request in the drive_query function
-- Removed index link support from drive_list function
+- Removed Index link support from drive_list function
 - Added multi-page telegraph support
 - Removed regex from drive_query function for better results
 - Added ping module
@@ -31,7 +33,11 @@
 - Added support for token.json file
 - Disabled OAuth OOB flow due to Google deprecation
 - Removed DRIVE_TOKEN env variable support
-- Added an option to generate the list of all shared drives connected to a google account into the drive_list file
+- Added an option in dlist.py script to generate the list of all shared drives connected to a google account into the drive_list file
 - Added clone status support
 - Fixed an issue where the bot was logging "Message to edit not found" error in every task of clone status function
 - Removed replit support as it exposes credentials in public repl
+- Fixed an issue where the bot was getting stuck when authorizing with token.json file while cloning
+- Added Index link support with better method
+- Added reply command to message support in clone, count, delete and permission module
+- Added Sharer support
