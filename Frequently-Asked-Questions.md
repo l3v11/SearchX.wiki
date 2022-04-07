@@ -21,7 +21,7 @@ Yes, that means it can search on sub-directories too.
 No
 
 ### Does this bot support cloning files?
-Yes, that means it can clone data from Drive / AppDrive / GDToT links.
+Yes, that means it can clone data from Drive / AppDrive / GDToT / Sharer links.
 
 ### How to remove commit id from a gist raw link?
 For example here's a gist raw link from which we will remove the commit id
