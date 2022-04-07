@@ -27,7 +27,7 @@
 > **NOTE:** If you have created SAs in the past from this script, you can also just re-download the keys by running the below script
 ```
 python3 gen_sa.py --download-keys PROJECTID
-```
+  ```
 <br>
 
 > There are two methods available for creating Service Accounts
@@ -50,7 +50,7 @@ python3 gen_sa.py --download-keys PROJECTID
   ```
   python3 gen_sa.py --download-keys PROJECTID
   ```
-> **Note:** Remember to replace `PROJECTID` with your project id.
+  > **Note:** Remember to replace `PROJECTID` with your project id
 
 ##### Creating SAs in new project
 - Run the below script to generate Service Accounts and download automatically
@@ -64,6 +64,10 @@ python3 gen_sa.py --download-keys PROJECTID
   ```
   javascript:(document.cookie);
   ```
+
+### Getting the Sharer cookies
+- Login / Register to [Sharer](https://sharer.pw)
+- Click on the *Green Padlock* of the address bar and click on *Cookies*
 
 ### Setting up the config.env file
 > Rename config_sample.env to config.env
@@ -79,10 +83,12 @@ python3 gen_sa.py --download-keys PROJECTID
 - `DATABASE_URL`: Create a cluster on [MongoDB](https://www.mongodb.com) to get this value
 - `IS_TEAM_DRIVE`: Set to **True** if the *DRIVE_FOLDER_ID* is from a Shared Drive
 - `USE_SERVICE_ACCOUNTS`: Set to **True** if the data will be cloned using Service Accounts. Refer to [Getting the Service Account files](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files#getting-the-service-account-files) for this to work.
-- `GDTOT_CRYPT`: Refer to [Getting the GDToT cookies](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#getting-the-gdtot-cookies) and fill the var with *CRYPT* value
-- `APPDRIVE_EMAIL`: Fill the email address of [AppDrive](https://appdrive.in) account
-- `APPDRIVE_PASS`: Fill the password of [AppDrive](https://appdrive.in) account
 - `DRIVE_INDEX_URL`: Refer to maple's [GDIndex](https://github.com/maple3142/GDIndex/) or Bhadoo's [Google Drive Index](https://gitlab.com/ParveenBhadooOfficial/Google-Drive-Index)<br>**Note:** The Index URL should not have any trailing '**/**'
 - `TOKEN_JSON_URL`: Fill the direct download link of **token.json** file
 - `ACCOUNTS_ZIP_URL`: Archive the **accounts** folder to a zip file. Then fill the direct download link of that file.
 - `DRIVE_LIST_URL`: Upload the **drive_list** file on [GitHub Gist](https://gist.github.com). Now open the raw link of that gist and remove [commit id](https://github.com/l3v11/SearchX/wiki/Frequently-Asked-Questions#how-to-remove-commit-id-from-a-gist-raw-link) from the link. Then fill the var with that link.<br>**Note:** This var is required for Deploying with [Workflow](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-workflow) to Heroku.
+- `GDTOT_CRYPT`: Refer to [Getting the GDToT cookies](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#getting-the-gdtot-cookies) and fill the var with *CRYPT* value
+- `APPDRIVE_EMAIL`: Fill the email address of [AppDrive](https://appdrive.in) account
+- `APPDRIVE_PASS`: Fill the password of [AppDrive](https://appdrive.in) account
+- `XSRF_TOKEN`: Refer to [Getting the Sharer cookies](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#getting-the-sharer-cookies) and fill the var with *XSRF_TOKEN* value
+- `laravel_session`: Refer to [Getting the Sharer cookies](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#getting-the-sharer-cookies) and fill the var with *laravel_session* value
