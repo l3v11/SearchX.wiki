@@ -1,9 +1,9 @@
 **A lot of thanks to them for what they did**
-- [Sreeraj V R](https://github.com/SVR666) - Created the bot
+- [Sreeraj V R](https://github.com/SVR666) - Made the Search bot
 - [Kaizoku](https://github.com/animekaizoku) - Applied various patches to improve performance and stability
 - [Snape](https://github.com/snape541) - Fixed some bugs
-- [Levi](https://github.com/l3v11) - A noob who touched some codes and re-wrote the whole wiki from scratch
-- [Anas](https://github.com/anasty17) - Added count, delete and shell modules
-- [Yuuki](https://github.com/xcscxr) - Added AppDrive and GDToT support
-- [Hrutvik](https://github.com/hsj51) - Added multi-token telegraph support
-- [SpeedX](https://github.com/SpeedyIndeedy) - Added all shared drives list support
+- [Levi](https://github.com/l3v11) - Maintaining the bot
+- [Anas](https://github.com/anasty17) - Made count, delete and shell modules
+- [Yuuki](https://github.com/xcscxr) - Made AppDrive, GDToT and Sharer scripts
+- [Hrutvik](https://github.com/hsj51) - Made multi-token telegraph function
+- [SpeedX](https://github.com/SpeedyIndeedy) - Made all shared drives list script
