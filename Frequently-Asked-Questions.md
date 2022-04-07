@@ -38,7 +38,7 @@ https://gist.githubusercontent.com/l3v11/7o1eed3691f87f7dcah11af1ld4bdeb1/raw/co
   ```
   cd accounts
   ```
-  > Grab emails form all SAs into emails.txt file
+  > Grab emails form all SAs and put them in the emails.txt file
 
 - For Windows using PowerShell
   ```
