@@ -1,7 +1,7 @@
 **Here's the list of features supported by the bot**
 
 - Searching on multiple TeamDrives with Recursive Search
-- Super fast search results
+- Super fast Search results
 - Clean UI
 - Cloning data from Google Drive / AppDrive / DriveApp / GDToT / Sharer links
 - Clone status
@@ -10,7 +10,7 @@
 - Setting data permission to 'Anyone with the link' directly from the bot
 - MongoDB for storing authorized users
 - Deploying to VPS
-- Deploying to Heroku with GitHub Workflow
+- Deploying to Heroku with GitHub Workflow and CLI
 - Multi-token telegraph support
 - Multi-page telegraph page results
 - Service Account (SA) for bypassing Google's limits
