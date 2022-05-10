@@ -4,7 +4,7 @@
 - [Snape](https://github.com/snape541) - Fixed some bugs
 - [Levi](https://github.com/l3v11) - Maintaining the bot
 - [Anas](https://github.com/anasty17) - Made count, delete and shell modules
-- [Yuuki](https://github.com/xcscxr) - Made AppDrive, GDToT and Sharer scripts
+- [Yuuki](https://github.com/xcscxr) - Made AppDrive and GDToT scripts
 - [Hrutvik](https://github.com/hsj51) - Made multi-token telegraph function
 - [SpeedX](https://github.com/SpeedyIndeedy) - Made all shared drives list script
 - [Agamya Samuel](https://github.com/agamya-samuel) - Added Index link support with better method
