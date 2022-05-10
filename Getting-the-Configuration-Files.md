@@ -65,10 +65,6 @@ python3 gen_sa.py --download-keys PROJECTID
   javascript:(document.cookie);
   ```
 
-### Getting the Sharer cookies
-- Login / Register to [Sharer](https://sharer.pw)
-- Click on the *Green Padlock* of the address bar and click on *Cookies*
-
 ### Setting up the config.env file
 > Rename config_sample.env to config.env
 
@@ -90,5 +86,3 @@ python3 gen_sa.py --download-keys PROJECTID
 - `APPDRIVE_EMAIL`: Fill the email address of [AppDrive](https://appdrive.in) account
 - `APPDRIVE_PASS`: Fill the password of [AppDrive](https://appdrive.in) account
 - `GDTOT_CRYPT`: Refer to [Getting the GDToT cookies](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#getting-the-gdtot-cookies) and fill the var with *CRYPT* value
-- `XSRF_TOKEN`: Refer to [Getting the Sharer cookies](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#getting-the-sharer-cookies) and fill the var with *XSRF_TOKEN* value
-- `laravel_session`: Refer to [Getting the Sharer cookies](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#getting-the-sharer-cookies) and fill the var with *laravel_session* value
