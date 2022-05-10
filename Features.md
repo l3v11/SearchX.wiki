@@ -3,7 +3,7 @@
 - Searching on multiple TeamDrives with Recursive Search
 - Super fast Search results
 - Clean UI
-- Cloning data from Google Drive / AppDrive / DriveApp / GDToT / Sharer links
+- Cloning data from Google Drive / AppDrive / DriveApp / GDToT links
 - Clone status
 - Counting data from Google Drive links
 - Deleting data from Google Drive
