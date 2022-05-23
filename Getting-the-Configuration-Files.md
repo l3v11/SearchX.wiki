@@ -13,13 +13,13 @@
 ### Getting the drive_list file
 - Run the below script and follow the screen to get the **drive_list** file
   ```
-  python3 dlist.py
+  python3 gen_list.py
   ```
 
 ### Getting the token.json file
 - Run the below script to generate the **token.json** file
   ```
-  python3 dtoken.py
+  python3 gen_token.py
   ```
 
 ### Getting the Service Account files
