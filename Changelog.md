@@ -41,30 +41,27 @@
 - Added Index link support with better method
 - Added reply command to message support in clone, count, delete and permission module
 - Added Sharer support
-- Remove Sharer support
-- Add email support in permission module
-- Change the /perm command to /share of permission module
-- Improve clone status function
-- Add clone limit support
-- Remove logger from shell module
-- Add status, cancel, eval and stats module
-- Improve help module
-- Add docker-compose.yml file
-- Add support for converting token.pickle file to token.json
-- Fix telegraph retry after error in list module
-- Fix deprecated parameters of google drive api
-- Fix time count of search results in list module
-- Add support for destination drives in clone module
-- Add support for generating the dest_list file by running the gen_list.py file
-- Add listkeys module
-- Add reply command to message support in list module
-- Improve listkeys module
-- Remove ANSI escape sequences
-- Fix bot not cloning data into destination drives
-- Add compress module
-- Add password support in compress module
-- Add command description in clone, compress and list module
-- Switch base image to Ubuntu 22.04
-
-
-
+- Removed Sharer support
+- Added email support in permission module
+- Changed the /perm command to /share of permission module
+- Improved clone status function
+- Added clone limit support
+- Removed logger from shell module
+- Added status, cancel, eval and stats module
+- Improved help module
+- Added docker-compose.yml file
+- Added support for converting token.pickle file to token.json
+- Fixed telegraph retry after error in list module
+- Fixed deprecated parameters of google drive api
+- Fixed time count of search results in list module
+- Added support for destination drives in clone module
+- Added support for generating the dest_list file by running the gen_list.py file
+- Added listkeys module
+- Added reply command to message support in list module
+- Improved listkeys module
+- Removed ANSI escape sequences
+- Fixed bot not cloning data into destination drives
+- Added compress module
+- Added password support in compress module
+- Added command description in clone, compress and list module
+- Switched base image to Ubuntu 22.04
