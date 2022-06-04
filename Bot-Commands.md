@@ -14,7 +14,7 @@ authorize - Grant authorization of an user
 unauthorize - Revoke authorization of an user
 users - Get a list of authorized chats
 listkeys - Get a list of keys
-shell - Execute bash commands
+shell - Run commands in terminal
 exechelp - Get help about executor
 ping - Ping the bot
 stats - Get the system statistics
