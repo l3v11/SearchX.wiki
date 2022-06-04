@@ -1,16 +1,23 @@
 ### Commands list
 ```
 start - Start the bot
-find - Search data on drives
-clone - Copy data to Drive
-count - Count data of Drive
-perm - Set data permission to Anyone
-del - Delete data from Drive
+find - Search data on Google Drive
+clone - Clone data to Google Drive
+archive - Archive data to Google Drive
+extract - Extract data to Google Drive
+count - Count data from Google Drive
+cancel - Cancel a task
+status - Get a status of all tasks
+share - Set data permission on Google Drive
+del - Delete data from Google Drive
 authorize - Grant authorization of an user
 unauthorize - Revoke authorization of an user
 users - View authorized chats
+listkeys - Get a list of keys
 shell - Execute bash commands
+exechelp - Get help about executor
 ping - Ping the bot
+stats - Get the system statistics
 log - Get the log file
 help - Get help
 ```
