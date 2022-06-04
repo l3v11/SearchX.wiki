@@ -1,5 +1,5 @@
 ### Getting started
-> This guide will cover everything for deploying the bot properly. Focus and patience are needed are as always.
+> This guide will cover everything for deploying the bot properly. Focus and patience are needed as always.
 - Run the below script to clone the repo
   ```
   git clone https://github.com/l3v11/SearchX
