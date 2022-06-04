@@ -12,7 +12,7 @@ share - Set data permission on Google Drive
 del - Delete data from Google Drive
 authorize - Grant authorization of an user
 unauthorize - Revoke authorization of an user
-users - View authorized chats
+users - Get a list of authorized chats
 listkeys - Get a list of keys
 shell - Execute bash commands
 exechelp - Get help about executor
