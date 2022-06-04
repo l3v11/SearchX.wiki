@@ -16,14 +16,3 @@
 > There are two guides available for deploying the bot
 - [Deploying to Heroku](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku) (free)
 - [Deploying to VPS](https://github.com/l3v11/SearchX/wiki/Deploying-to-VPS) (paid)
-
-### Searching data efficiently
-> As there's a telegraph limit exists for contents, you may not get the data you were looking for. Using flags can reduce the problem most of the time. There are two flags available.
-- `-f` is for searching files only
-  ```
-  /find -f <query>
-  ```
-- `-d` is for searching folders only
-  ```
-  /find -d <query>
-  ```
