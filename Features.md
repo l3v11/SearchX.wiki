@@ -2,9 +2,9 @@
 
 - Find data on Google Drive
 - Recursive Search support (only with `root` or Shared Drives)
-- Clone data from Google Drive, AppDrive, DriveApp, GDToT links
-- Archive data from Google Drive, AppDrive, DriveApp and GDToT
-- Extract data from Google Drive, AppDrive, DriveApp and GDToT
+- Clone data from Google Drive, AppDrive and GDToT
+- Archive data from Google Drive, AppDrive and GDToT
+- Extract data from Google Drive, AppDrive and GDToT
 - Count data from Google Drive
 - Delete data from Google Drive
 - Set data permission on Google Drive
