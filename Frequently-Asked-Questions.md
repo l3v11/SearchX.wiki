@@ -10,9 +10,8 @@ Deploy with [Workflow](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku
 - Upload this [app.json](https://gist.github.com/l3v11/abb7c0461629883aed5a8bda8142e805) file on the root directory of your forked repo
 - Then add the below code in Readme.md
   ```
-  [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/<username>/SearchX)
+  [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
   ```
-  > **Note**: Remember to replace `<username>` with your GitHub username
 
 ### Does this bot support recursive search?
 Yes, that means it can search on sub-directories too.
@@ -21,7 +20,7 @@ Yes, that means it can search on sub-directories too.
 No
 
 ### Does this bot support cloning files?
-Yes, that means it can clone data from Drive / AppDrive / GDToT / Sharer links.
+Yes, that means it can clone data from Google Drive, AppDrive and GDToT links.
 
 ### How to remove commit id from a gist raw link?
 For example here's a gist raw link from which we will remove the commit id
