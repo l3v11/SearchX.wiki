@@ -1,8 +1,5 @@
 ### What's this bot about?
-This is a telegram bot writen in python for searching data on Google Drive. Supports multiple Shared Drives (TDs). Able to clone data from drive.
-
-### Can I deploy this bot on [Railway](https://railway.app)?
-No, they will flag your account.
+This is a multipurpose telegram bot writen in python for Google Drive
 
 ### Why there's no "Deploy to Heroku" button?
 Deploy with [Workflow](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-workflow) or [CLI](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-cli). But if you need that button, follow the below steps
@@ -14,13 +11,10 @@ Deploy with [Workflow](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku
   ```
 
 ### Does this bot support recursive search?
-Yes, that means it can search on sub-directories too.
+Yes
 
-### Will this bot work with Folder ID?
+### Does this bot works with Folder ID?
 No
-
-### Does this bot support cloning files?
-Yes, that means it can clone data from Google Drive, AppDrive and GDToT links.
 
 ### How to remove commit id from a gist raw link?
 For example here's a gist raw link from which we will remove the commit id
