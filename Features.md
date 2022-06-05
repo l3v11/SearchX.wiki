@@ -1,8 +1,8 @@
 **Here's the list of features supported by the bot**
 
-- Find data on Google Drive
+- Search data on Google Drive
 - Recursive Search support (only with `root` or Shared Drives)
-- Clone data from Google Drive, AppDrive and GDToT
+- Copy data from Google Drive, AppDrive and GDToT
 - Archive data from Google Drive, AppDrive and GDToT
 - Extract data from Google Drive, AppDrive and GDToT
 - Count data from Google Drive
