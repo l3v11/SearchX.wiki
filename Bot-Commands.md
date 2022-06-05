@@ -2,7 +2,7 @@
 ```
 start - Start the bot
 find - Search data on Google Drive
-clone - Clone data to Google Drive
+clone - Copy data to Google Drive
 archive - Archive data to Google Drive
 extract - Extract data to Google Drive
 count - Count data from Google Drive
