@@ -48,4 +48,4 @@ https://gist.githubusercontent.com/l3v11/7o1eed3691f87f7dcah11af1ld4bdeb1/raw/co
 - Now add emails from emails.txt to a Google Group, then add that Google Group to your Shared Drive and promote to `Manager`. After that delete email.txt file from the accounts folder.
 
 ### Getting this error - 'python3' is not recognized as an internal or external command, operable program or batch file.
-Use `py` instead of `python3`
+Use `python` or `py` instead of `python3`
