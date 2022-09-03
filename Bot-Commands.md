@@ -7,18 +7,21 @@ archive - Archive data to Google Drive
 extract - Extract data to Google Drive
 count - Count data from Google Drive
 cancel - Cancel a task
-status - Get a status of all tasks
+status - Get status of all tasks
 share - Set data permission on Google Drive
 del - Delete data from Google Drive
 authorize - Grant authorization of an user
 unauthorize - Revoke authorization of an user
-users - Get a list of authorized chats
-listkeys - Get a list of keys
+users - Get the list of authorized users
+listkeys - Get the list of keys
 shell - Run commands in terminal
-exechelp - Get help about executor
+eval - Evaluate Python expressions
+exec - Execute Python code
+clearlocals - Clear locals
 ping - Ping the bot
 stats - Get the system statistics
 log - Get the log file
+restart - Restart the bot
 help - Get help
 ```
 
