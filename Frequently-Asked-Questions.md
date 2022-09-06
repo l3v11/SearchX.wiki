@@ -1,5 +1,5 @@
 ### What's this bot about?
-This is a multipurpose telegram bot writen in python for Google Drive
+This is a multipurpose telegram bot written in python for Google Drive
 
 ### Why there's no "Deploy to Heroku" button?
 Deploy with [Workflow](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-workflow) or [CLI](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-cli). But if you need that button, follow the below steps
