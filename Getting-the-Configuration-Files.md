@@ -1,4 +1,4 @@
-### Getting the credentials.json file
+## Getting the credentials.json file
 - Visit the [Google Cloud Platform](https://console.developers.google.com/apis/credentials)
 - Go to the **OAuth consent screen** tab, fill the form and save it
 - Then go to the **Credentials** tab and click on **Create Credentials -> OAuth client ID**
@@ -10,20 +10,20 @@
   pip3 install google-api-python-client google-auth-httplib2 google-auth-oauthlib
   ```
 
-### Getting the drive_list file
+## Getting the drive_list file
 - Run the below script and follow the screen to get the **drive_list** file
   ```
   python3 gen_list.py
   ```
 
-### Getting the token.json file
+## Getting the token.json file
 - Run the below script to generate the **token.json** file
   ```
   python3 gen_token.py
   ```
   **Note:** The **token.pickle** file can be converted to **token.json** by running the script
 
-### Setting up the config.env file
+## Setting up the config.env file
 > Rename **config_sample.env** to **config.env**
 
 ***Required config***
@@ -51,7 +51,7 @@
 - `APPDRIVE_PASS`: Fill the password of [AppDrive](https://appdrive.in) account
 - `GDTOT_CRYPT`: Refer to [Getting the GDToT cookies](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#getting-the-gdtot-cookies) and fill the var with **CRYPT** value
 
-### Getting the Service Account files
+## Getting the Service Account files
 **Warning:** Abuse of this feature is not the aim and not recommended to make a lot of projects, just one project and 100 SAs will allow a plenty of use. It's also possible that over abuse might get the projects banned by Google.
 > **NOTE:** If you have created SAs in the past from this script, you can also just re-download the keys by running the below script
 ```
@@ -87,7 +87,7 @@ python3 gen_sa.py --download-keys PROJECTID
   python3 gen_sa_accounts.py --quick-setup 1 --new-only
   ```
 
-### Getting the GDToT cookies
+## Getting the GDToT cookies
 - Login / Register to [GDToT](https://new.gdtot.eu)
 - Copy paste the below script on the address bar
   ```
