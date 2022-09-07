@@ -1,19 +1,10 @@
 ### What's this bot about?
-This is a multipurpose telegram bot written in python for Google Drive
-
-### Why there's no "Deploy to Heroku" button?
-Deploy with [Workflow](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-workflow) or [CLI](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-cli). But if you need that button, follow the below steps
-- Fork the [repo](https://github.com/l3v11/SearchX)
-- Upload this [app.json](https://gist.github.com/l3v11/abb7c0461629883aed5a8bda8142e805) file on the root directory of your forked repo
-- Then add the below code in Readme.md
-  ```
-  [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
-  ```
+This is a multipurpose Telegram bot written in Python for Google Drive
 
 ### Does this bot support recursive search?
 Yes
 
-### Does this bot works with Folder ID?
+### Does this bot work with Folder ID?
 No
 
 ### How to remove commit id from a gist raw link?
@@ -27,25 +18,25 @@ https://gist.githubusercontent.com/l3v11/7o1eed3691f87f7dcah11af1ld4bdeb1/raw/co
 ```
 
 ### How to add SAs into Shared Drive
-- Mount the accounts folder
+- Mount the **accounts** folder
   ```
   cd accounts
   ```
-  > Grab email addresses form all SAs and put them in the emails.txt file
+  > Grab email addresses form all SAs and put them into the **emails.txt** file
 
-- For Windows using PowerShell
+- For **Windows** using **PowerShell**
   ```
   $emails = Get-ChildItem .\**.json |Get-Content -Raw |ConvertFrom-Json |Select -ExpandProperty client_email >>emails.txt
   ```
-- For Linux / MacOs
+- For **Linux / macOS**
   ```
   grep -oPh '"client_email": "\K[^"]+' *.json > emails.txt
   ```
-- Unmount the accounts folder
+- Unmount the **accounts** folder
   ```
   cd ..
   ```
-- Now add emails from emails.txt to a Google Group, then add that Google Group to your Shared Drive and promote to `Manager`. After that delete email.txt file from the accounts folder.
+- Now add emails from **emails.txt** to a Google Group, then add that Google Group to your Shared Drive and promote it to `Manager`. After that delete the **email.txt** file from **accounts** folder.
 
 ### Getting this error - 'python3' is not recognized as an internal or external command, operable program or batch file.
 Use `python` or `py` instead of `python3`
