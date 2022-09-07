@@ -65,3 +65,24 @@
 - Added password support in compress module
 - Added command description in clone, compress and list module
 - Switched base image to Ubuntu 22.04
+- Removed DriveApp support
+- Fixed bug in extracting rar files
+- Added restart module
+- Added support for extracting files in .7z format from folder
+- Fixed UnicodeDecodeError issue while generating all drives list with gen_list.py file
+- Added archival and extraction progress in compress module
+- Added the ability to cancel archival or extraction task
+- Fixed AppDrive domain issue
+- Changed Telegraph domain to graph.org since many users reported that telegra.ph domain has been blocked in India
+- Fixed GDToT domain issue
+- Added support for switching to random SA on each task
+- Improved code quality
+- Created FUNDING.yml
+- Fixed locale issue
+- Fixed random SA switching issue
+- Added custom name support in compress module
+- Improved destination change support in clone module
+- Removed support for generating the dest_list file by running gen_list.py file
+- Removed listkeys module
+- Switched base image to Ubuntu 20.04
+- Improved README
