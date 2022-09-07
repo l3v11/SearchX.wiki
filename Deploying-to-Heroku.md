@@ -5,6 +5,7 @@
 - Deploying with [CLI](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-cli)
 
 ## Deploying with Workflow
+
 - Fork the [repository](https://github.com/l3v11/SearchX)
 - On the forked repo, go to **Settings -> Secrets** and click on the **New repository secret** button
 - Enter these vars one by one with correct value
@@ -19,6 +20,7 @@
   > **Note**: Don't change variables from Heroku. If you want to change any var, do it in config.env file on your gist, after that restart the app dyno.
 
 ## Deploying with CLI
+
 - Install [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli)
 - Login to your heroku account
   ```
