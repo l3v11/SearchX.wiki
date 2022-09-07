@@ -1,32 +1,24 @@
-- Install Tmux
+![Docker Compose](https://quintagroup.com/cms/technology/Images/docker-compose-button.jpg)
+
+## Deploying with Docker Compose
+
+- Install [Docker Compose](https://docs.docker.com/compose/install/)
   ```
-  sudo apt install tmux
+  sudo apt install docker-compose
   ```
 
-- Clone the repo
+- Clone the [repository](https://github.com/l3v11/SearchX)
   ```
-  git clone https://github.com/l3v11/SearchX.git
-  ```
-
-- Go to SearchX directory
-  ```
-  cd SearchX
+  git clone https://github.com/l3v11/SearchX.git && cd SearchX
   ```
 
-- Install requirements
+- Configure the bot
   ```
-  pip3 install --no-cache-dir -r requirements.txt
-  ```
-
-- Now create a new session in Tmux
-  ```
-  tmux new -s searchbot
+  cp config_sample.env config.env
+  nano config.env
   ```
 
-- Start the bot
+- Build and run the app with Compose
   ```
-  bash start.sh
+  sudo docker-compose up
   ```
-
-- Exit from tmux
-  > Press `Ctrl` + `B` + `D` on keyboard 
