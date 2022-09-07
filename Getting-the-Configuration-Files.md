@@ -1,9 +1,9 @@
 ### Getting the credentials.json file
 - Visit the [Google Cloud Platform](https://console.developers.google.com/apis/credentials)
-- Go to the *OAuth consent screen* tab, fill the form and save it
-- Then go to the *Credentials* tab and click on *Create Credentials* -> *OAuth client ID*
-- Choose *Desktop* from the list and click on the *Create* button
-- Now click on the *Download JSON* button to download the credential file
+- Go to the **OAuth consent screen** tab, fill the form and save it
+- Then go to the **Credentials** tab and click on **Create Credentials -> OAuth client ID**
+- Choose **Desktop** from the list and click on the **Create** button
+- Now click on the **Download JSON** button to download the credentials file
 - Move that file to the root of the repo and rename it to **credentials.json**
 - Then run the below script
   ```
@@ -24,7 +24,7 @@
   **Note:** The **token.pickle** file can be converted to **token.json** by running the script
 
 ### Setting up the config.env file
-> Rename config_sample.env to config.env
+> Rename **config_sample.env** to **config.env**
 
 ***Required config***
 - `BOT_TOKEN`: Get this token by creating a bot in [@BotFather](https://t.me/BotFather)
@@ -36,13 +36,13 @@
 - `AUTHORIZED_CHATS`: Fill the user_id and/or chat_id you want to authorize, separate them with space.<br>**Example:** "*1234567890* *-1122334455* *921229569*"
 - `DATABASE_URL`: Create a cluster on [MongoDB](https://www.mongodb.com) to get this value
 - `IS_TEAM_DRIVE`: Set to **True** if the *DRIVE_FOLDER_ID* is from a Shared Drive
-- `USE_SERVICE_ACCOUNTS`: Set to **True** if the data will be cloned using Service Accounts. Refer to [Getting the Service Account files](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files#getting-the-service-account-files) for this to work.
+- `USE_SERVICE_ACCOUNTS`: Set to **True** if the data to be cloned using Service Accounts. Refer to [Getting the Service Account files](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files#getting-the-service-account-files) for this to work.
 - `STATUS_UPDATE_INTERVAL`: Interval in seconds after the task progress will be updated *(Default is set to **10**)*
 - `TELEGRAPH_ACCS`: Choose how many telegraph tokens will be generated *(Default is set to **1**)*
 - `INDEX_URL`: Refer to maple's [GDIndex](https://github.com/maple3142/GDIndex/) or Bhadoo's [Google Drive Index](https://gitlab.com/ParveenBhadooOfficial/Google-Drive-Index)<br>**Note:** The Index URL should not have any trailing '**/**'
-- `CLONE_LIMIT`: Limit the size of cloning data
+- `CLONE_LIMIT`: Set the size limit of data cloning tasks
 <br>**Note:** Only integer value is supported. Default unit is set to '**GB**'
-- `COMPRESS_LIMIT`: Limit the size of archiving and extracting data
+- `COMPRESS_LIMIT`: Set the size limit of data archiving and extracting tasks
 <br>**Note:** Only integer value is supported. Default unit is set to '**GB**'
 - `TOKEN_JSON_URL`: Fill the direct download link of **token.json** file
 - `ACCOUNTS_ZIP_URL`: Archive the **accounts** folder to a zip file. Then fill the direct download link of that file.
@@ -59,7 +59,7 @@ python3 gen_sa.py --download-keys PROJECTID
   ```
 <br>
 
-> There are two methods available for creating Service Accounts
+> These two methods are available for creating Service Accounts
 - [Creating SAs in existing project (Recommended)](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#creating-sas-in-existing-project-recommended)
 - [Creating SAs in new project](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#creating-sas-in-new-project)
 ##### Creating SAs in existing project (Recommended)
@@ -79,7 +79,7 @@ python3 gen_sa.py --download-keys PROJECTID
   ```
   python3 gen_sa.py --download-keys PROJECTID
   ```
-  > **Note:** Remember to replace `PROJECTID` with your project id
+  > **Note:** Remember to replace `PROJECTID` with your project's id
 
 ##### Creating SAs in new project
 - Run the below script to generate Service Accounts and download automatically
