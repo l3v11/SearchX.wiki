@@ -1,5 +1,6 @@
 **Here's the list of changes made to the bot**
 
+##### Project Initiation - Nov 9, 2021
 - Made a clone of the SearchX-bot repo created by Sreeraj V R
 - Applied patches from Kaizoku
 - Added option to load config.env and drive_list file externally from a direct link
@@ -10,17 +11,40 @@
 - Re-wrote the whole wiki from scratch and made it beginner friendly
 - Reduced time to build the bot
 - Added Shell module to execute bash commands from the bot
+- Added docker-compose.yml for VPS
+
+##### Nov 16, 2021
 - Added clone module to clone data from drive
+
+##### Dec 14, 2021
 - Added count module to get the size of a directory or file
 - Added delete module to delete data on the drive from bot
 - Added help module for getting help about the bot
+- Fixed list error and counting trashed items
+
+##### Dec 22, 2021
+- Improved logging
+
+##### Dec 28, 2021
 - Added GDToT support for cloning files from GDToT link
+
+##### Dec 31, 2021
 - Brought back authorized_chats.txt support and Authorization module
 - Added MongoDB support for storing authorized users
+
+##### Jan 6, 2022
 - Added permission module for setting data permission to 'Anyone with the link' from the bot
+
+##### Jan 8, 2022
 - Added option to use token.json (DRIVE_TOKEN) file for authorization when the bot gives error while using SA
+
+##### Feb 4, 2022
 - Added Appdrive + DriveApp support and updated GDToT
+
+##### Mar 12, 2022
 - Added support for deploying the bot to Replit
+
+##### Mar 16, 2022
 - Implemented Batch HTTP Request in the drive_query function
 - Removed Index link support from drive_list function
 - Added multi-page telegraph support
@@ -30,57 +54,118 @@
 - Improved GDToT function
 - Removed unnecessary functions
 - Added multi-token telegraph support
+
+##### Mar 17, 2022
+- Fixed cookie checker in parser tools
 - Added support for token.json file
 - Disabled OAuth OOB flow due to Google deprecation
+
+##### Mar 21, 2022
 - Removed DRIVE_TOKEN env variable support
+
+##### Mar 27, 2022
 - Added an option in dlist.py script to generate the list of all shared drives connected to a google account into the drive_list file
+
+##### Mar 28, 2022
 - Added clone status support
+
+##### Mar 29, 2022
 - Fixed an issue where the bot was logging "Message to edit not found" error in every task of clone status function
 - Removed replit support as it exposes credentials in public repl
 - Fixed an issue where the bot was getting stuck when authorizing with token.json file while cloning
+
+##### Mar 30, 2022
 - Added Index link support with better method
+
+##### Mar 31, 2022
 - Added reply command to message support in clone, count, delete and permission module
+
+##### Apr 5, 2022
 - Added Sharer support
+
+##### May 10, 2022
 - Removed Sharer support
+
+##### May 16, 2022
 - Added email support in permission module
 - Changed the /perm command to /share of permission module
+
+##### May 22, 2022
 - Improved clone status function
 - Added clone limit support
 - Removed logger from shell module
 - Added status, cancel, eval and stats module
+
+##### May 23, 2022
 - Improved help module
 - Added docker-compose.yml file
 - Added support for converting token.pickle file to token.json
+
+##### May 25, 2022
 - Fixed telegraph retry after error in list module
 - Fixed deprecated parameters of google drive api
 - Fixed time count of search results in list module
+
+##### May 28, 2022
 - Added support for destination drives in clone module
 - Added support for generating the dest_list file by running the gen_list.py file
 - Added listkeys module
+
+##### May 29, 2022
 - Added reply command to message support in list module
 - Improved listkeys module
-- Removed ANSI escape sequences
+
+##### May 30, 2022
+- Removed the ANSI escape sequences from gen_list.py and gen_token.py files since Windows doesn't support it by default
 - Fixed bot not cloning data into destination drives
-- Added compress module
+
+##### Jun 3, 2022
+- Added compress module for archiving and extracting data from Google Drive
 - Added password support in compress module
 - Added command description in clone, compress and list module
 - Switched base image to Ubuntu 22.04
+
+##### Jun 4, 2022
 - Removed DriveApp support
 - Fixed bug in extracting rar files
+
+##### Jun 6, 2022
 - Added restart module
+
+##### Jun 12, 2022
 - Added support for extracting files in .7z format from folder
+
+##### Jun 20, 2022
 - Fixed UnicodeDecodeError issue while generating all drives list with gen_list.py file
+
+##### Jul 31, 2022
 - Added archival and extraction progress in compress module
 - Added the ability to cancel archival or extraction task
+
+##### Aug 14, 2022
 - Fixed AppDrive domain issue
+
+##### Aug 19, 2022
 - Changed Telegraph domain to graph.org since many users reported that telegra.ph domain has been blocked in India
+
+##### Aug 26, 2022
 - Fixed GDToT domain issue
+
+##### Aug 28, 2022
 - Added support for switching to random SA on each task
 - Improved code quality
 - Created FUNDING.yml
+
+##### Aug 30, 2022
 - Fixed locale issue
+
+##### Sep 1, 2022
 - Fixed random SA switching issue
+
+##### Sep 4, 2022
 - Added custom name support in compress module
+
+##### Sep 7, 2022
 - Improved destination change support in clone module
 - Removed support for generating the dest_list file by running gen_list.py file
 - Removed listkeys module
