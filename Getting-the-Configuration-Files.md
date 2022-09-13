@@ -40,9 +40,9 @@
 - `STATUS_UPDATE_INTERVAL`: Interval in seconds after the task progress will be updated *(Default is set to **10**)*
 - `TELEGRAPH_ACCS`: Choose how many telegraph tokens will be generated *(Default is set to **1**)*
 - `INDEX_URL`: Refer to maple's [GDIndex](https://github.com/maple3142/GDIndex/) or Bhadoo's [Google Drive Index](https://gitlab.com/ParveenBhadooOfficial/Google-Drive-Index)<br>**Note:** The Index URL should not have any trailing '**/**'
-- `CLONE_LIMIT`: Set the size limit of data cloning tasks
+- `CLONE_LIMIT`: Set the size limit of data clone tasks
 <br>**Note:** Only integer value is supported. Default unit is set to '**GB**'
-- `COMPRESS_LIMIT`: Set the size limit of data archiving and extracting tasks
+- `ARCHIVE_LIMIT`: Set the size limit of data compression and extraction tasks
 <br>**Note:** Only integer value is supported. Default unit is set to '**GB**'
 - `TOKEN_JSON_URL`: Fill the direct download link of **token.json** file
 - `ACCOUNTS_ZIP_URL`: Archive the **accounts** folder to a zip file. Then fill the direct download link of that file.
