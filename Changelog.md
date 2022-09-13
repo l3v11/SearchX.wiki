@@ -1,3 +1,8 @@
+**Sep 13, 2022**
+- Fixed an issue where the bot was getting stuck when authorizing with token.json file while cloning folders having 20+ files
+- Renamed compress module to archive module
+- Changed the compression data command of archive module from /archive to /compress
+
 **Sep 7, 2022**
 - Improved destination change support in clone module
 - Removed support for generating the dest_list file by running gen_list.py file
