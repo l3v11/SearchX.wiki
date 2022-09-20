@@ -1,3 +1,6 @@
+**Sep 20, 2022**
+- Renamed AUTHORIZED_CHATS env variable to AUTHORIZED_USERS
+
 **Sep 13, 2022**
 - Fixed an issue where the bot was getting stuck when authorizing with token.json file while cloning folders having 20+ files
 - Renamed compress module to archive module
