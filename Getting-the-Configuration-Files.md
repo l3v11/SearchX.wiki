@@ -33,16 +33,16 @@
 - `DOWNLOAD_DIR`: Fill the path of local folder where the data will be downloaded
 
 ***Optional config***
-- `AUTHORIZED_CHATS`: Fill the user_id and/or chat_id you want to authorize, separate them with space.<br>**Example:** "*1234567890* *-1122334455* *921229569*"
+- `AUTHORIZED_USERS`: Fill the user_id and/or chat_id you want to authorize, separate them with space.<br>**Example:** "*1234567890* *-1122334455* *921229569*"
 - `DATABASE_URL`: Create a cluster on [MongoDB](https://www.mongodb.com) to get this value
 - `IS_TEAM_DRIVE`: Set to **True** if the *DRIVE_FOLDER_ID* is from a Shared Drive
 - `USE_SERVICE_ACCOUNTS`: Set to **True** if the data to be cloned using Service Accounts. Refer to [Getting the Service Account files](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files#getting-the-service-account-files) for this to work.
 - `STATUS_UPDATE_INTERVAL`: Interval in seconds after the task progress will be updated *(Default is set to **10**)*
 - `TELEGRAPH_ACCS`: Choose how many telegraph tokens will be generated *(Default is set to **1**)*
 - `INDEX_URL`: Refer to maple's [GDIndex](https://github.com/maple3142/GDIndex/) or Bhadoo's [Google Drive Index](https://gitlab.com/ParveenBhadooOfficial/Google-Drive-Index)<br>**Note:** The Index URL should not have any trailing '**/**'
-- `CLONE_LIMIT`: Set the size limit of data clone tasks
-<br>**Note:** Only integer value is supported. Default unit is set to '**GB**'
 - `ARCHIVE_LIMIT`: Set the size limit of data compression and extraction tasks
+<br>**Note:** Only integer value is supported. Default unit is set to '**GB**'
+- `CLONE_LIMIT`: Set the size limit of data clone tasks
 <br>**Note:** Only integer value is supported. Default unit is set to '**GB**'
 - `TOKEN_JSON_URL`: Fill the direct download link of **token.json** file
 - `ACCOUNTS_ZIP_URL`: Archive the **accounts** folder to a zip file. Then fill the direct download link of that file.
