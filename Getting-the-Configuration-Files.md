@@ -30,13 +30,13 @@
 - `BOT_TOKEN`: Get this token by creating a bot in [@BotFather](https://t.me/BotFather)
 - `OWNER_ID`: Fill the user ID of bot owner
 - `DRIVE_FOLDER_ID`: Fill the folder ID of drive where the data will be cloned
-- `DOWNLOAD_DIR`: Fill the path of local folder where the data will be downloaded
 
 ***Optional config***
 - `AUTHORIZED_USERS`: Fill the user_id and/or chat_id you want to authorize, separate them with space.<br>**Example:** "*1234567890* *-1122334455* *921229569*"
 - `DATABASE_URL`: Create a cluster on [MongoDB](https://www.mongodb.com) to get this value
 - `IS_TEAM_DRIVE`: Set to **True** if the *DRIVE_FOLDER_ID* is from a Shared Drive
 - `USE_SERVICE_ACCOUNTS`: Set to **True** if the data to be cloned using Service Accounts. Refer to [Getting the Service Account files](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files#getting-the-service-account-files) for this to work.
+- `DOWNLOAD_DIR`: Fill the path of local folder where the data will be downloaded
 - `STATUS_UPDATE_INTERVAL`: Interval in seconds after the task progress will be updated *(Default is set to **10**)*
 - `TELEGRAPH_ACCS`: Choose how many telegraph tokens will be generated *(Default is set to **1**)*
 - `INDEX_URL`: Refer to maple's [GDIndex](https://github.com/maple3142/GDIndex/) or Bhadoo's [Google Drive Index](https://gitlab.com/ParveenBhadooOfficial/Google-Drive-Index)<br>**Note:** The Index URL should not have any trailing '**/**'
