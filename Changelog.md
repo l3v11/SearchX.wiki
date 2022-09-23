@@ -1,3 +1,7 @@
+**Sep 23, 2022**
+- Made list module to sort the list of data by folder and name order
+- Made the DOWNLOAD_DIR env variable an optional config
+
 **Sep 20, 2022**
 - Renamed AUTHORIZED_CHATS env variable to AUTHORIZED_USERS
 
