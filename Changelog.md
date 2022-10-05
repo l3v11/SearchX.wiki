@@ -1,3 +1,6 @@
+**Oct 5, 2022**
+- Fixed Index Link appearance issue in clone module
+
 **Sep 23, 2022**
 - Made list module to sort the list of data by folder and name order
 - Made the DOWNLOAD_DIR env variable an optional config
