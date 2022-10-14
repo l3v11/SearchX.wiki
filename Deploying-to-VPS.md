@@ -10,7 +10,7 @@
 - Clone the [repository](https://github.com/l3v11/SearchX)
   ```
   git clone https://github.com/l3v11/SearchX.git
-cd SearchX
+  cd SearchX
   ```
 
 - Configure the bot
