@@ -1,3 +1,7 @@
+**Oct 13, 2022**
+- Fixed shell module not replying to commands
+- Fixed bot crashing when some optional env vars aren't filled up
+
 **Oct 5, 2022**
 - Fixed Index Link appearance issue in clone module
 
