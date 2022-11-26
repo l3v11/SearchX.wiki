@@ -4,7 +4,7 @@ This is a multipurpose Telegram bot written in Python for Google Drive
 ### Does this bot support recursive search?
 Yes
 
-### Does this bot work with Folder ID?
+### Does this bot search data with Folder ID?
 No
 
 ### How to remove commit id from a gist raw link?
