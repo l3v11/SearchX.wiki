@@ -1,3 +1,16 @@
+**Nov 24, 2022**
+- Fixed bot crashing when DOWNLOAD_DIR env var isn't filled up
+
+**Oct 31, 2022**
+- Fixed bot crashing while cloning, compressing or extracting data
+
+**Oct 29, 2022**
+- Fixed name 'PyMongoError' is not defined
+- Fixed bot crashing on startup
+
+**Oct 25, 2022**
+- Removed "Deploy to Heroku" workflow support
+
 **Oct 13, 2022**
 - Fixed shell module not replying to commands
 - Fixed bot crashing when some optional env vars aren't filled up
