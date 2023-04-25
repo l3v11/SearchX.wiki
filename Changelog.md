@@ -1,3 +1,21 @@
+**Mar 29, 2023**
+- Fixed typo
+
+**Mar 20, 2023**
+- Added mediainfo, frames and collage modules
+
+**Jan 6, 2023**
+- Specified PTB version to 13.15
+
+**Dec 21, 2022**
+- Added exception handling for invalid Drive Key
+
+**Dec 20, 2022**
+- Added Bookmark support for storing Destination Drive IDs into database
+
+**Dec 13, 2022**
+- Removed AppDrive support
+
 **Nov 24, 2022**
 - Fixed bot crashing when DOWNLOAD_DIR env var isn't filled up
 
