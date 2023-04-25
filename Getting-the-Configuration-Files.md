@@ -47,8 +47,6 @@
 - `TOKEN_JSON_URL`: Fill the direct download link of **token.json** file
 - `ACCOUNTS_ZIP_URL`: Archive the **accounts** folder to a zip file. Then fill the direct download link of that file.
 - `DRIVE_LIST_URL`: Upload the **drive_list** file on [GitHub Gist](https://gist.github.com). Now open the raw link of that gist and remove [commit id](https://github.com/l3v11/SearchX/wiki/Frequently-Asked-Questions#how-to-remove-commit-id-from-a-gist-raw-link) from the link. Then fill the var with that link.<br>**Note:** This var is required for Deploying with [Workflow](https://github.com/l3v11/SearchX/wiki/Deploying-to-Heroku#deploying-with-workflow) to Heroku.
-- `APPDRIVE_EMAIL`: Fill the email address of [AppDrive](https://appdrive.in) account
-- `APPDRIVE_PASS`: Fill the password of [AppDrive](https://appdrive.in) account
 - `GDTOT_CRYPT`: Refer to [Getting the GDToT cookies](https://github.com/l3v11/SearchX/wiki/Getting-the-Configuration-Files/#getting-the-gdtot-cookies) and fill the var with **CRYPT** value
 
 ## Getting the Service Account files
